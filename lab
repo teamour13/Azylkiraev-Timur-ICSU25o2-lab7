@@ -1,0 +1,7 @@
+def is_palindrome_original(s):
+    cleaned_s = s.lower().replace(" ", "")
+    return cleaned_s == cleaned_s[::- ]
+test strings = ["А роза упала на лапу Азора", "шалаш", "привет", "Аргентина манит негра", "101"]
+for text in test strings:
+     result = plndrm(text)
+     print(f"'{text}' - это палиндром? {result}")
